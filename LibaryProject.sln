@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibaryProject", "LibaryProject\LibaryProject.csproj", "{C1A0F204-F974-4093-A9E0-A376721605F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1A0F204-F974-4093-A9E0-A376721605F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1A0F204-F974-4093-A9E0-A376721605F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1A0F204-F974-4093-A9E0-A376721605F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1A0F204-F974-4093-A9E0-A376721605F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {437B9500-0B6F-4B1F-8613-A8D1093FA959}
+	EndGlobalSection
+EndGlobal
